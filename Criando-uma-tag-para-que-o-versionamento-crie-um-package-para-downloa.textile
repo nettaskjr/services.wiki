@@ -4,3 +4,7 @@ git push origin v1.0.0
 Ao enviar a tag, o GitHub Actions automaticamente iniciará o workflow definido no deploy.yml.
 Após a execução bem-sucedida do workflow, uma nova Release será criada na seção "Releases" do seu repositório no GitHub, contendo o pacote shell_scripts_vX.Y.Z.tar.gz para download.
 
+https://github.com/nettaskjr/services/archive/refs/tags/v1.0.0.tar.gz
+
+
+
